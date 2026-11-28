@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
-  <title id="title">Adheesha Chamod, Software Engineer at X-Venture</title>
-  <desc id="desc">Domain events flowing through three Kafka partitions into a consumer group.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 30 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Adheesha Chamod, Software Engineer</title>
+  <desc id="desc">Domain events flowing through three Kafka partitions into a consumer.</desc>
   <style>
     .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Consolas, "Liberation Mono", monospace; }
@@ -23,13 +23,13 @@
   </defs>
 
   <!-- Identity -->
-  <text class="sans muted" x="40" y="84" font-size="16">Software Engineer at X-Venture</text>
-  <text class="sans ink" x="38" y="140" font-size="52" font-weight="700" letter-spacing="-1.2">Adheesha Chamod</text>
-  <text class="sans soft" x="40" y="186" font-size="18">I turn complex problems into clean, scalable,</text>
-  <text class="sans soft" x="40" y="212" font-size="18">and maintainable solutions.</text>
-  <text class="sans muted" x="40" y="252" font-size="14">Backend-first, full-stack when needed. Colombo, Sri Lanka.</text>
+  <text class="sans muted" x="2" y="94" font-size="18">Software Engineer</text>
+  <text class="sans ink" x="0" y="152" font-size="52" font-weight="700" letter-spacing="-1.2">Adheesha Chamod</text>
+  <text class="sans soft" x="2" y="200" font-size="21">I turn complex problems into clean, scalable,</text>
+  <text class="sans soft" x="2" y="228" font-size="21">and maintainable solutions.</text>
 
   <!-- Topic -->
+  <g transform="translate(36 0)">
   <text class="mono muted" x="560" y="60" font-size="12">topic: domain-events</text>
 
   <text class="mono muted" x="530" y="96" font-size="12">p0</text>
@@ -58,5 +58,5 @@
 
   <!-- Consumer -->
   <line class="consumer" x1="914" y1="76" x2="914" y2="228"/>
-  <text class="mono muted" x="920" y="256" font-size="12" text-anchor="end">consumer-group: adheesha</text>
+  </g>
 </svg>

@@ -1,41 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235" role="img" aria-labelledby="title desc">
   <title id="title">Tech stack</title>
-  <desc id="desc">Frontend: React, Angular, TypeScript, JavaScript. Backend: Java, Spring Boot, C#, ASP.NET Core, REST APIs. Messaging: Apache Kafka, event-driven architecture, microservices. Data: PostgreSQL, MySQL, MongoDB. Tooling: Git, Docker, AWS, Linux, Postman.</desc>
+  <desc id="desc">Frontend: Angular, React, TypeScript, JavaScript. Backend: Java, Spring Boot, C#, ASP.NET Core. Messaging: Apache Kafka, event-driven systems, microservices. Data: MongoDB, PostgreSQL.</desc>
   <style>
     .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     .ink { fill: #E6EDF3; }
     .muted { fill: #8B98A9; }
-    .sep { fill: #2A3647; }
+    .sep { fill: #8B98A9; fill-opacity: .55; }
     .rail { stroke: #4FB6A8; stroke-opacity: .45; stroke-width: 2; }
-    .rule { stroke: #2A3647; stroke-width: 1; stroke-dasharray: 3 5; }
-    .core { fill: #4FB6A8; }
-    .edge { fill: #0D1117; fill-opacity: 0; stroke: #4FB6A8; stroke-width: 2; }
-    .label { font-size: 14px; }
-    .items { font-size: 17px; }
-    .primary { font-weight: 600; }
+    .edge { fill: #0D1117; stroke: #4FB6A8; stroke-width: 2; }
+    .label { font-size: 16px; }
+    .items { font-size: 19px; }
   </style>
 
   <!-- Request path: frontend → backend → messaging → data -->
-  <line class="rail" x1="48" y1="40" x2="48" y2="205"/>
+  <line class="rail" x1="8" y1="40" x2="8" y2="205"/>
 
-  <circle class="edge" cx="48" cy="40" r="6"/>
-  <text class="sans muted label" x="76" y="45">Frontend</text>
-  <text class="sans ink items" x="200" y="46">React<tspan class="sep">   /   </tspan>Angular<tspan class="sep">   /   </tspan>TypeScript<tspan class="sep">   /   </tspan>JavaScript</text>
+  <circle class="edge" cx="8" cy="40" r="6"/>
+  <text class="sans muted label" x="36" y="45">Frontend</text>
+  <text class="sans ink items" x="170" y="46">Angular<tspan class="sep">   /   </tspan>React<tspan class="sep">   /   </tspan>TypeScript<tspan class="sep">   /   </tspan>JavaScript</text>
 
-  <circle class="core" cx="48" cy="95" r="7"/>
-  <text class="sans muted label" x="76" y="100">Backend</text>
-  <text class="sans ink items primary" x="200" y="101">Java<tspan class="sep">   /   </tspan>Spring Boot<tspan class="sep">   /   </tspan>C#<tspan class="sep">   /   </tspan>ASP.NET Core<tspan class="sep">   /   </tspan>REST APIs</text>
+  <circle class="edge" cx="8" cy="95" r="6"/>
+  <text class="sans muted label" x="36" y="100">Backend</text>
+  <text class="sans ink items" x="170" y="101">Java<tspan class="sep">   /   </tspan>Spring Boot<tspan class="sep">   /   </tspan>C#<tspan class="sep">   /   </tspan>ASP.NET Core</text>
 
-  <circle class="core" cx="48" cy="150" r="7"/>
-  <text class="sans muted label" x="76" y="155">Messaging</text>
-  <text class="sans ink items primary" x="200" y="156">Apache Kafka<tspan class="sep">   /   </tspan>Event-driven architecture<tspan class="sep">   /   </tspan>Microservices</text>
+  <circle class="edge" cx="8" cy="150" r="6"/>
+  <text class="sans muted label" x="36" y="155">Messaging</text>
+  <text class="sans ink items" x="170" y="156">Apache Kafka<tspan class="sep">   /   </tspan>Event-driven systems<tspan class="sep">   /   </tspan>Microservices</text>
 
-  <circle class="edge" cx="48" cy="205" r="6"/>
-  <text class="sans muted label" x="76" y="210">Data</text>
-  <text class="sans ink items" x="200" y="211">PostgreSQL<tspan class="sep">   /   </tspan>MySQL<tspan class="sep">   /   </tspan>MongoDB</text>
+  <circle class="edge" cx="8" cy="205" r="6"/>
+  <text class="sans muted label" x="36" y="210">Data</text>
+  <text class="sans ink items" x="170" y="211">MongoDB<tspan class="sep">   /   </tspan>PostgreSQL</text>
 
-  <line class="rule" x1="40" y1="240" x2="920" y2="240"/>
-
-  <text class="sans muted label" x="76" y="273">Tooling</text>
-  <text class="sans muted items" x="200" y="274">Git<tspan class="sep">   /   </tspan>Docker<tspan class="sep">   /   </tspan>AWS<tspan class="sep">   /   </tspan>Linux<tspan class="sep">   /   </tspan>Postman</text>
 </svg>
