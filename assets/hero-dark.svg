@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 30 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Adheesha Chamod, Software Engineer</title>
+  <desc id="desc">Domain events flowing through three Kafka partitions into a consumer.</desc>
+  <style>
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Consolas, "Liberation Mono", monospace; }
+    .ink { fill: #E6EDF3; }
+    .soft { fill: #E6EDF3; fill-opacity: .82; }
+    .muted { fill: #8B98A9; }
+    .rule { stroke: #2A3647; stroke-width: 1; }
+    .consumer { stroke: #4FB6A8; stroke-width: 3; stroke-linecap: round; }
+    .rec rect { fill: #F0B44C; fill-opacity: .1; stroke: #F0B44C; stroke-opacity: .65; }
+    .rec text { fill: #F0B44C; font-size: 11px; }
+    .rec { animation-name: flow; animation-timing-function: linear; animation-iteration-count: infinite; }
+    .s1 { transform: translateX(0px); }
+    .s2 { transform: translateX(116px); }
+    .s3 { transform: translateX(232px); }
+    @keyframes flow { from { transform: translateX(-112px); } to { transform: translateX(344px); } }
+    @media (prefers-reduced-motion: reduce) { .rec { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="lane"><rect x="0" y="-14" width="340" height="28"/></clipPath>
+  </defs>
+
+  <!-- Identity -->
+  <text class="sans muted" x="2" y="94" font-size="18">Software Engineer</text>
+  <text class="sans ink" x="0" y="152" font-size="52" font-weight="700" letter-spacing="-1.2">Adheesha Chamod</text>
+  <text class="sans soft" x="2" y="200" font-size="21">I turn complex problems into clean, scalable,</text>
+  <text class="sans soft" x="2" y="228" font-size="21">and maintainable solutions.</text>
+
+  <!-- Topic -->
+  <g transform="translate(36 0)">
+  <text class="mono muted" x="560" y="60" font-size="12">topic: domain-events</text>
+
+  <text class="mono muted" x="530" y="96" font-size="12">p0</text>
+  <line class="rule" x1="560" y1="92" x2="900" y2="92"/>
+  <g transform="translate(560 92)" clip-path="url(#lane)">
+    <g class="rec mono s1" style="animation-duration:12s;animation-delay:0s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">OrderPlaced</text></g>
+    <g class="rec mono s2" style="animation-duration:12s;animation-delay:-4s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">PaymentSettled</text></g>
+    <g class="rec mono s3" style="animation-duration:12s;animation-delay:-8s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">InvoiceSent</text></g>
+  </g>
+
+  <text class="mono muted" x="530" y="156" font-size="12">p1</text>
+  <line class="rule" x1="560" y1="152" x2="900" y2="152"/>
+  <g transform="translate(560 152)" clip-path="url(#lane)">
+    <g class="rec mono s1" style="animation-duration:15s;animation-delay:-1s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">UserJoined</text></g>
+    <g class="rec mono s2" style="animation-duration:15s;animation-delay:-6s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">EmailVerified</text></g>
+    <g class="rec mono s3" style="animation-duration:15s;animation-delay:-11s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">ProfileSaved</text></g>
+  </g>
+
+  <text class="mono muted" x="530" y="216" font-size="12">p2</text>
+  <line class="rule" x1="560" y1="212" x2="900" y2="212"/>
+  <g transform="translate(560 212)" clip-path="url(#lane)">
+    <g class="rec mono s1" style="animation-duration:10.5s;animation-delay:-2s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">StockReserved</text></g>
+    <g class="rec mono s2" style="animation-duration:10.5s;animation-delay:-5.5s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">OrderShipped</text></g>
+    <g class="rec mono s3" style="animation-duration:10.5s;animation-delay:-9s"><rect x="0" y="-12" width="108" height="24" rx="4"/><text x="9" y="4">OrderDelivered</text></g>
+  </g>
+
+  <!-- Consumer -->
+  <line class="consumer" x1="914" y1="76" x2="914" y2="228"/>
+  </g>
+</svg>

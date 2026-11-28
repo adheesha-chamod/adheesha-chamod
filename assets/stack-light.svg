@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235" role="img" aria-labelledby="title desc">
+  <title id="title">Tech stack</title>
+  <desc id="desc">Frontend: Angular, React, TypeScript, JavaScript. Backend: Java, Spring Boot, C#, ASP.NET Core. Messaging: Apache Kafka, event-driven systems, microservices. Data: MongoDB, PostgreSQL.</desc>
+  <style>
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .ink { fill: #1B2533; }
+    .muted { fill: #5B6878; }
+    .sep { fill: #5B6878; fill-opacity: .55; }
+    .rail { stroke: #23857A; stroke-opacity: .45; stroke-width: 2; }
+    .edge { fill: #FFFFFF; stroke: #23857A; stroke-width: 2; }
+    .label { font-size: 16px; }
+    .items { font-size: 19px; }
+  </style>
+
+  <!-- Request path: frontend → backend → messaging → data -->
+  <line class="rail" x1="8" y1="40" x2="8" y2="205"/>
+
+  <circle class="edge" cx="8" cy="40" r="6"/>
+  <text class="sans muted label" x="36" y="45">Frontend</text>
+  <text class="sans ink items" x="170" y="46">Angular<tspan class="sep">   /   </tspan>React<tspan class="sep">   /   </tspan>TypeScript<tspan class="sep">   /   </tspan>JavaScript</text>
+
+  <circle class="edge" cx="8" cy="95" r="6"/>
+  <text class="sans muted label" x="36" y="100">Backend</text>
+  <text class="sans ink items" x="170" y="101">Java<tspan class="sep">   /   </tspan>Spring Boot<tspan class="sep">   /   </tspan>C#<tspan class="sep">   /   </tspan>ASP.NET Core</text>
+
+  <circle class="edge" cx="8" cy="150" r="6"/>
+  <text class="sans muted label" x="36" y="155">Messaging</text>
+  <text class="sans ink items" x="170" y="156">Apache Kafka<tspan class="sep">   /   </tspan>Event-driven systems<tspan class="sep">   /   </tspan>Microservices</text>
+
+  <circle class="edge" cx="8" cy="205" r="6"/>
+  <text class="sans muted label" x="36" y="210">Data</text>
+  <text class="sans ink items" x="170" y="211">MongoDB<tspan class="sep">   /   </tspan>PostgreSQL</text>
+
+</svg>
