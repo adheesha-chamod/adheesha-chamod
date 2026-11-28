@@ -4,14 +4,14 @@
   <img alt="Adheesha Chamod, Software Engineer. I turn complex problems into clean, scalable, and maintainable solutions." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
-Hi, I'm Adheesha. I build enterprise applications and the integrations that connect them to other systems. Most of that work is on the backend: microservices in Java with Spring Boot, or C# with ASP.NET Core, passing events to each other through Kafka. When a project needs a frontend, I build that too, in Angular or React.
+I'm a software engineer with experience in microservice-based and event-driven systems, as well as enterprise integrations. I work mostly on the backend with Java, Spring Boot and MongoDB, and I also have experience with C#, ASP.NET Core and PostgreSQL. When a project needs it, I work on the frontend too, using TypeScript, JavaScript, Angular and React.
 
 ### What I work with
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Frontend: Angular, React, TypeScript, JavaScript. Backend: Java, Spring Boot, C#, ASP.NET Core. Messaging: Apache Kafka, event-driven systems, microservices. Data: MongoDB, PostgreSQL." src="./assets/stack-dark.svg" width="100%">
+  <img alt="Frontend: Angular, React, TypeScript, JavaScript. Backend: Java, Spring Boot, C#, ASP.NET Core. Data: MongoDB, PostgreSQL." src="./assets/stack-dark.svg" width="100%">
 </picture>
 
 ### On GitHub
@@ -38,22 +38,5 @@ Hi, I'm Adheesha. I build enterprise applications and the integrations that conn
 ### Get in touch
 
 <p>
-  <a href="https://www.linkedin.com/in/adheesha-chamod">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg">
-      <img alt="LinkedIn" src="./assets/contact-linkedin-dark.svg" height="28">
-    </picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://medium.com/@adheeshachamoddesilva">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-medium-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-medium-light.svg">
-      <img alt="Medium" src="./assets/contact-medium-dark.svg" height="28">
-    </picture></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:adheeshachamoddesilva@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-email-light.svg">
-      <img alt="Email" src="./assets/contact-email-dark.svg" height="28">
-    </picture></a>
+  <a href="https://www.linkedin.com/in/adheesha-chamod"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-linkedin-light.svg"><img alt="LinkedIn" src="./assets/contact-linkedin-dark.svg" height="28"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://medium.com/@adheeshachamoddesilva"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-medium-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-medium-light.svg"><img alt="Medium" src="./assets/contact-medium-dark.svg" height="28"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:adheeshachamoddesilva@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-email-light.svg"><img alt="Email" src="./assets/contact-email-dark.svg" height="28"></picture></a>
 </p>
